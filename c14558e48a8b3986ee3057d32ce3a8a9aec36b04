@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6c8ddf2_8d6839a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-04-18T03:22:39Z",
+      "side": 1,
+      "message": "Don\u0027t submit until after fxr/517181",
+      "revId": "c14558e48a8b3986ee3057d32ce3a8a9aec36b04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
