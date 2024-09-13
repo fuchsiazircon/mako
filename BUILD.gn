@@ -5,6 +5,7 @@
 import("//build/python/python_library.gni")
 
 python_library("mako") {
+  enable_mypy = false
   source_root = "mako"
   sources = [
     "__init__.py",
